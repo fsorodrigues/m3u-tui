@@ -1,0 +1,21 @@
+# Binaries
+m3u-tui
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test files
+*.m3u
+*.m3u8
+test/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
